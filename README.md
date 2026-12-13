@@ -2,6 +2,7 @@
 This is my first repository and my first Project.
 MoneyMate -- Personal Finance Tracker
 ▶ Watch the MoneyMate Video Demo
+https://youtu.be/kT02_dJ0i7g?si=Sa3a1UfjtNYo-OjJ
 
 1. Project Overview
 MoneyMate is a simple, graphical personal finance tracker designed to
